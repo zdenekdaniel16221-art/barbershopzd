@@ -73,7 +73,22 @@ body:has(.gallery-window[open],.gallery-viewer[open]){overflow:hidden}
 .social-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .social-links a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 9px;border:1px solid #9b743e;border-radius:6px;background:#100b0b;color:var(--gold);font-size:14px}
 .social-links a:hover{border-color:var(--gold);background:#251b15}
-</style></head><body><header><div class="nav"><a class="brand" href="#domu"><img src="assets/logo.jpg" alt="Logo Barbershop Zdeněk Daniel" width="54" height="54"><b>BARBERSHOP<br>ZDENĚK DANIEL</b></a><nav aria-label="Hlavní menu"><a href="#sluzby">Služby</a><a href="#cenik">Ceník</a><a href="#galerie">Galerie</a><a href="#kontakt">Kontakt</a><a href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger>Rezervace</a></nav></div></header>
+.barbers{border:1px solid #9b743e;border-radius:8px;background:linear-gradient(145deg,#201612,#0c0909)}
+.barbers summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 22px;color:var(--gold);font:24px Georgia,serif;list-style:none;cursor:pointer}
+.barbers summary::-webkit-details-marker{display:none}
+.barbers summary:hover{background:#9b743e22}
+.barbers summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.barbers summary::after{content:"";width:10px;height:10px;margin:0 4px 5px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.barbers[open] summary::after{margin:5px 4px 0;transform:rotate(225deg)}
+.barber-profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0 16px 16px}
+.barber-profile{display:grid;grid-template-columns:minmax(0,36%) minmax(0,1fr);overflow:hidden;border:1px solid #9b743e66;border-radius:6px;background:#100b0b}
+.barber-profile img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;object-position:center 42%}
+.barber-copy{padding:16px}
+.barber-copy h3{margin:0 0 8px;color:var(--gold);font:24px Georgia,serif}
+.barber-copy p{margin:0;font-size:15px}
+@media(max-width:760px){.barber-profiles{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.barber-profile{grid-template-columns:minmax(0,1fr)}.barber-profile img{height:auto;aspect-ratio:4/3}nav{flex-wrap:wrap}}
+</style></head><body><header><div class="nav"><a class="brand" href="#domu"><img src="assets/logo.jpg" alt="Logo Barbershop Zdeněk Daniel" width="54" height="54"><b>BARBERSHOP<br>ZDENĚK DANIEL</b></a><nav aria-label="Hlavní menu"><a href="#sluzby">Služby</a><a href="#cenik">Ceník</a><a href="#galerie">Galerie</a><a href="#barberi">Barbeři</a><a href="#kontakt">Kontakt</a><a href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger>Rezervace</a></nav></div></header>
 <main class="page"><section class="hero" id="domu"><img class="hero-art" src="assets/hero.webp" alt="Vítej v mém Barbershopu Zdeněk Daniel. Preciznost, styl, charakter." width="1024" height="498" fetchpriority="high"><div class="mobile-copy"><h1>Barbershop<br>Zdeněk Daniel</h1><p>PRECIZNOST · STYL · CHARAKTER</p></div><div class="booking-widget" id="rezervace"><a class="booking-fallback" href="https://www.sumupbookings.com/barbershopzd">REZERVOVAT ONLINE</a></div></section>
 <section class="section wrap" id="sluzby"><h2 class="section-title"><span>Moje služby</span></h2><div class="services"><article class="service"><img src="assets/service-kids-photo.webp" alt="Dětský střih s precizním skin fade v černozlatém barber stylu" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Dětský střih do 12 let</h3><p class="service-price">200 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Dětský střih do 12 let">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-combo-photo.webp" alt="Kompletka – precizní fade a profesionálně tvarované vousy" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Kompletka</h3><p class=service-detail>Vlasy + vousy</p><p class="service-price">340 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Kompletka">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-cut-photo.webp" alt="Pánský střih s precizním přechodem a upraveným vrškem" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Pánský střih</h3><p class="service-price">270 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Pánský střih">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-full-photo.webp" alt="Fullservis – hot towel rituál s teplým ručníkem v polohovaném barber křesle" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Fullservis</h3><p class="service-price">470 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Fullservis">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-beard-photo.webp" alt="Detail profesionálně upravených hnědých vousů z bočního pohledu" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Úprava vousů</h3><p class="service-price">150 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Úprava vousů">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-color-photo.webp" alt="Detail rovnoměrně obarvených tmavých vousů z předního šikmého pohledu" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Barvení vousů</h3><p class="service-price">od 50 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Barvení vousů">REZERVOVAT</a></div></article></div></section>
 <section class="section wrap" id="galerie">
@@ -85,6 +100,21 @@ body:has(.gallery-window[open],.gallery-viewer[open]){overflow:hidden}
 <button type="button" aria-label="Zvětšit fotografii: Střih před a po"><img src="assets/gallery-before-after.webp" alt="Dvě fotografie zákazníka před střihem a po něm" loading="lazy" decoding="async" width="904" height="1443"></button>
 </div>
 <div class="gallery-action"><button class="btn" type="button" id="openGallery" aria-haspopup="dialog" aria-controls="galleryDialog">Zobrazit fotky a videa <b aria-hidden="true">»</b></button></div>
+</section>
+<section class="section wrap" id="barberi" aria-labelledby="barberi-title">
+<details class="barbers">
+<summary id="barberi-title">Barbeři</summary>
+<div class="barber-profiles">
+<article class="barber-profile">
+<img src="assets/barber-slavek.webp" alt="Slávek v černém oblečení v barbershopu" width="720" height="1280" loading="lazy" decoding="async">
+<div class="barber-copy"><h3>Slávek</h3><p>Slávek je mladý, osmnáctiletý kadeřník, kterého kadeřnictví opravdu baví a je jeho velkou vášní. Rád tvoří nové účesy, zkouší moderní střihy a každým zákazníkem získává nové zkušenosti. Do své práce dává srdce, trpělivost a chuť se posouvat dál. Jeho snem je jednou být špičkovým barberem, na kterého se lidé budou rádi vracet. ✂️🔥</p></div>
+</article>
+<article class="barber-profile">
+<img src="assets/barber-richard.webp" alt="Richard v šedé mikině v barbershopu" width="720" height="1280" loading="lazy" decoding="async">
+<div class="barber-copy"><h3>Richard</h3><p>Richardovi je 18 let a kadeřnictví ho baví, protože v něm může spojit kreativitu, svůj styl a šikovnost. Rád se učí nové techniky, zdokonaluje své střihy a chce, aby každý zákazník odcházel spokojený. Je mladý, ambiciózní a má chuť na sobě makat, aby se z jeho koníčku jednou stala pořádná kariéra. 💈😎</p></div>
+</article>
+</div>
+</details>
 </section>
 <div class="bottom"><section id="cenik"><h2 class="section-title"><span>Ceník</span></h2><dl class="prices"><div class="price"><dt>Dětský střih do 12 let</dt><dd>200 Kč</dd></div><div class="price"><dt>Kompletka<small>Vlasy + vousy</small></dt><dd>340 Kč</dd></div><div class="price"><dt>Pánský střih</dt><dd>270 Kč</dd></div><div class="price"><dt>Fullservis</dt><dd>470 Kč</dd></div><div class="price"><dt>Úprava vousů</dt><dd>150 Kč</dd></div><div class="price"><dt>Barvení vousů</dt><dd>od 50 Kč</dd></div></dl><p>Platba kartou, hotově (cash) nebo QR kódem.</p></section><div class="motto">Tvůj styl.<br>Moje vášeň.</div><section class="contact" id="kontakt"><h2 class="section-title"><span>Kontakt</span></h2><p><span class="contact-icon" aria-hidden="true">☎</span><a href="tel:+420604457754">+420 604 457 754</a></p><div class="opening-hours"><h3 id="opening-hours-title">Otevírací doba</h3><table aria-labelledby="opening-hours-title"><tbody>
 <tr><th scope="row">Pondělí</th><td><span class="hours-slot"><time datetime="09:00">09:00</time> – <time datetime="12:00">12:00</time></span><span class="hours-slot"><time datetime="13:00">13:00</time> – <time datetime="18:00">18:00</time></span></td></tr>
@@ -207,5 +237,11 @@ mediaDialog.addEventListener('close',()=>{
   galleryVideo.load();
   galleryVideo.hidden=true;
 });
+const barberDetails=document.querySelector('.barbers');
+const showBarbers=()=>{barberDetails.open=true};
+const showBarbersFromHash=()=>{if(location.hash==='#barberi')showBarbers()};
+document.querySelector('nav a[href="#barberi"]').addEventListener('click',showBarbers);
+window.addEventListener('hashchange',showBarbersFromHash);
+showBarbersFromHash();
 document.querySelectorAll('nav a').forEach(link=>link.addEventListener('click',()=>{document.querySelector('nav .active')?.classList.remove('active');link.classList.add('active')}));
 </script></body></html>
