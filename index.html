@@ -36,6 +36,23 @@
 @media(max-width:600px){.review-card{width:270px;padding:20px}.reviews{padding-top:25px}}
 @media(prefers-reduced-motion:reduce){.reviews.is-ready .reviews-track{animation:none}.reviews.is-ready .reviews-window{overflow-x:auto}.reviews-group[aria-hidden="true"]{display:none}.reviews-toggle{display:none}}
 .gallery button{position:relative}.gallery-action{margin-top:20px}
+.gallery-preview{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gallery-window{box-sizing:border-box;width:min(92vw,860px);max-width:none;max-height:88vh;max-height:88dvh;padding:0;border-radius:8px;overscroll-behavior:contain}
+.gallery-window .gallery{padding:10px 18px 18px}
+.gallery-window .gallery img{max-height:none}
+.gallery-window .gallery button{float:none;font:inherit}
+.gallery-window .gallery .gallery-video{cursor:pointer}
+.gallery-video span{position:absolute;bottom:8px;left:8px;padding:3px 8px;border:1px solid var(--gold);border-radius:4px;background:#100b0be8;color:var(--cream);font-size:12px}
+.gallery-window-head{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#100b0b}
+.gallery-window-head h2{margin:0;color:var(--gold);font:24px Georgia,serif}
+dialog .gallery-close{float:none;flex:none;min-width:44px;min-height:44px;border:1px solid #9b743e66;border-radius:5px;line-height:1}
+dialog .gallery-close:hover{background:#251b15}
+.gallery-viewer{width:max-content;max-width:92vw;border-radius:8px}
+.gallery-viewer .gallery-window-head{position:static;justify-content:flex-end;padding:0 0 8px}
+.gallery-viewer img,.gallery-viewer video{display:block;max-width:100%;max-height:72vh;max-height:72dvh;margin:auto;object-fit:contain}
+.gallery-viewer [hidden]{display:none}
+body:has(.gallery-window[open],.gallery-viewer[open]){overflow:hidden}
+@media(max-width:600px){.gallery-preview{gap:8px}.gallery-window-head{padding-inline:12px}.gallery-window .gallery{padding-inline:12px}}
 .opening-hours{margin-top:24px;padding-top:18px;border-top:1px solid #9b743e66}
 .opening-hours h3{margin:0 0 12px;color:var(--gold);font:22px/1.3 Georgia,serif}
 .opening-hours table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
@@ -59,7 +76,16 @@
 </style></head><body><header><div class="nav"><a class="brand" href="#domu"><img src="assets/logo.jpg" alt="Logo Barbershop Zdeněk Daniel" width="54" height="54"><b>BARBERSHOP<br>ZDENĚK DANIEL</b></a><nav aria-label="Hlavní menu"><a href="#sluzby">Služby</a><a href="#cenik">Ceník</a><a href="#galerie">Galerie</a><a href="#kontakt">Kontakt</a><a href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger>Rezervace</a></nav></div></header>
 <main class="page"><section class="hero" id="domu"><img class="hero-art" src="assets/hero.webp" alt="Vítej v mém Barbershopu Zdeněk Daniel. Preciznost, styl, charakter." width="1024" height="498" fetchpriority="high"><div class="mobile-copy"><h1>Barbershop<br>Zdeněk Daniel</h1><p>PRECIZNOST · STYL · CHARAKTER</p></div><div class="booking-widget" id="rezervace"><a class="booking-fallback" href="https://www.sumupbookings.com/barbershopzd">REZERVOVAT ONLINE</a></div></section>
 <section class="section wrap" id="sluzby"><h2 class="section-title"><span>Moje služby</span></h2><div class="services"><article class="service"><img src="assets/service-kids-photo.webp" alt="Dětský střih s precizním skin fade v černozlatém barber stylu" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Dětský střih do 12 let</h3><p class="service-price">200 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Dětský střih do 12 let">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-combo-photo.webp" alt="Kompletka – precizní fade a profesionálně tvarované vousy" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Kompletka</h3><p class=service-detail>Vlasy + vousy</p><p class="service-price">340 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Kompletka">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-cut-photo.webp" alt="Pánský střih s precizním přechodem a upraveným vrškem" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Pánský střih</h3><p class="service-price">270 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Pánský střih">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-full-photo.webp" alt="Fullservis – hot towel rituál s teplým ručníkem v polohovaném barber křesle" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Fullservis</h3><p class="service-price">470 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Fullservis">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-beard-photo.webp" alt="Detail profesionálně upravených hnědých vousů z bočního pohledu" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Úprava vousů</h3><p class="service-price">150 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Úprava vousů">REZERVOVAT</a></div></article><article class="service"><img src="assets/service-color-photo.webp" alt="Detail rovnoměrně obarvených tmavých vousů z předního šikmého pohledu" width="1440" height="1080" loading="lazy" decoding="async"><div class="service-copy"><h3>Barvení vousů</h3><p class="service-price">od 50 Kč</p><a class="service-booking" href="https://www.sumupbookings.com/barbershopzd" data-booking-trigger aria-label="REZERVOVAT – Barvení vousů">REZERVOVAT</a></div></article></div></section>
-<section class="section wrap" id="galerie"><h2 class="section-title"><span>Naše práce</span></h2><div class="gallery"><button type="button" data-photo="kids" aria-label="Zvětšit fotografii: Dětský střih"><img src="assets/gallery-kids-v2.webp" alt="Chlapec se světlým fade sedí v černém barber křesle čelem k zrcadlu" loading="lazy" decoding="async" width="1200" height="1200"></button><button type="button" data-photo="cut" aria-label="Zvětšit fotografii: Pánský střih"><img src="assets/gallery-cut-v2.webp" alt="Pánský fade zezadu a z boku, zákazník sleduje svůj střih v zrcadle" loading="lazy" decoding="async" width="1200" height="1200"></button><button type="button" data-photo="beard" aria-label="Zvětšit fotografii: Úprava vousů"><img src="assets/gallery-beard-v2.webp" alt="Upravené vousy z bočního pohledu a v odrazu zrcadla před zákazníkem" loading="lazy" decoding="async" width="1200" height="1200"></button><button type="button" data-photo="kids-second" aria-label="Zvětšit fotografii: Dětský střih – krátký fade"><img src="assets/gallery-kids-second-v2.webp" alt="Chlapec s krátkým tmavým fade sleduje hotový střih v zrcadle" loading="lazy" decoding="async" width="1200" height="1200"></button><button type="button" data-photo="low-fade" aria-label="Zvětšit fotografii: Low fade"><img src="assets/gallery-low-fade.webp" alt="Pánský low fade s nízkým přechodem nad uchem, zákazník sedí čelem k zrcadlu" loading="lazy" decoding="async" width="1200" height="1200"></button><button type="button" data-photo="mid-fade" aria-label="Zvětšit fotografii: Mid fade"><img src="assets/gallery-mid-fade.webp" alt="Pánský mid fade s přechodem v polovině boků, pohled na hotový střih před zrcadlem" loading="lazy" decoding="async" width="1200" height="1200"></button><button type="button" data-photo="taper-fade" aria-label="Zvětšit fotografii: Taper fade"><img src="assets/gallery-taper-fade.webp" alt="Pánský taper fade s jemným přechodem na spáncích a zátylku před zrcadlem" loading="lazy" decoding="async" width="1200" height="1200"></button></div><div class="gallery-action"><button class="btn" type="button" id="openGallery">▧ &nbsp; Galerie střihů <b>»</b></button></div></section>
+<section class="section wrap" id="galerie">
+<h2 class="section-title"><span>Naše práce</span></h2>
+<div class="gallery gallery-preview">
+<button type="button" aria-label="Zvětšit fotografii: Dětský střih"><img src="assets/gallery-kids-v2.webp" alt="Chlapec se světlým fade sedí v černém barber křesle čelem k zrcadlu" loading="lazy" decoding="async" width="1200" height="1200"></button>
+<button type="button" aria-label="Zvětšit fotografii: Pánský střih"><img src="assets/gallery-cut-v2.webp" alt="Pánský fade zezadu a z boku, zákazník sleduje svůj střih v zrcadle" loading="lazy" decoding="async" width="1200" height="1200"></button>
+<button type="button" aria-label="Zvětšit fotografii: Úprava vousů"><img src="assets/gallery-beard-v2.webp" alt="Upravené vousy z bočního pohledu a v odrazu zrcadla před zákazníkem" loading="lazy" decoding="async" width="1200" height="1200"></button>
+<button type="button" aria-label="Zvětšit fotografii: Dětský střih – krátký fade"><img src="assets/gallery-kids-second-v2.webp" alt="Chlapec s krátkým tmavým fade sleduje hotový střih v zrcadle" loading="lazy" decoding="async" width="1200" height="1200"></button>
+</div>
+<div class="gallery-action"><button class="btn" type="button" id="openGallery" aria-haspopup="dialog" aria-controls="galleryDialog">Zobrazit fotky a videa <b aria-hidden="true">»</b></button></div>
+</section>
 <div class="bottom"><section id="cenik"><h2 class="section-title"><span>Ceník</span></h2><dl class="prices"><div class="price"><dt>Dětský střih do 12 let</dt><dd>200 Kč</dd></div><div class="price"><dt>Kompletka<small>Vlasy + vousy</small></dt><dd>340 Kč</dd></div><div class="price"><dt>Pánský střih</dt><dd>270 Kč</dd></div><div class="price"><dt>Fullservis</dt><dd>470 Kč</dd></div><div class="price"><dt>Úprava vousů</dt><dd>150 Kč</dd></div><div class="price"><dt>Barvení vousů</dt><dd>od 50 Kč</dd></div></dl><p>Platba kartou, hotově (cash) nebo QR kódem.</p></section><div class="motto">Tvůj styl.<br>Moje vášeň.</div><section class="contact" id="kontakt"><h2 class="section-title"><span>Kontakt</span></h2><p><span class="contact-icon" aria-hidden="true">☎</span><a href="tel:+420604457754">+420 604 457 754</a></p><div class="opening-hours"><h3 id="opening-hours-title">Otevírací doba</h3><table aria-labelledby="opening-hours-title"><tbody>
 <tr><th scope="row">Pondělí</th><td><span class="hours-slot"><time datetime="09:00">09:00</time> – <time datetime="12:00">12:00</time></span><span class="hours-slot"><time datetime="13:00">13:00</time> – <time datetime="18:00">18:00</time></span></td></tr>
 <tr><th scope="row">Úterý</th><td><span class="hours-slot"><time datetime="09:00">09:00</time> – <time datetime="12:00">12:00</time></span><span class="hours-slot"><time datetime="13:00">13:00</time> – <time datetime="18:00">18:00</time></span></td></tr>
@@ -84,7 +110,27 @@
 <li class="review-card"><div class="review-stars" role="img" aria-label="5 z 5 hvězdiček">★★★★★</div><blockquote>Super, spokojenost</blockquote><div class="review-author">Karolína Hošková</div><div class="review-source">Zdroj recenze: Google · 5/5</div></li>
 <li class="review-card"><div class="review-stars" role="img" aria-label="5 z 5 hvězdiček">★★★★★</div><blockquote>Supr servis, kvalitní strih. Spokojenost 👍👍</blockquote><div class="review-author">Peta Bledy</div><div class="review-source">Zdroj recenze: Google · 5/5</div></li>
 </ul></div></div></section>
-<footer>BARBERSHOP ZDENĚK DANIEL &nbsp; · &nbsp; EST. 2025</footer></main><dialog id="photoDialog" aria-label="Galerie střihů"><button type="button" aria-label="Zavřít galerii">×</button><img src="assets/gallery-kids-v2.webp" alt="Chlapec se světlým fade sedí v černém barber křesle čelem k zrcadlu"></dialog>
+<footer>BARBERSHOP ZDENĚK DANIEL &nbsp; · &nbsp; EST. 2025</footer></main>
+<dialog class="gallery-window" id="galleryDialog" aria-labelledby="gallery-title">
+<div class="gallery-window-head"><h2 id="gallery-title">Galerie střihů</h2><button class="gallery-close" type="button" aria-label="Zavřít galerii">×</button></div>
+<div class="gallery">
+<button type="button" aria-label="Zvětšit fotografii: Detail vousů"><img src="assets/gallery-beard-detail.webp" alt="Detail plnovousu s ostře zarovnanými liniemi" loading="lazy" decoding="async" width="900" height="1600"></button>
+<button type="button" aria-label="Zvětšit fotografii: Fade s kudrnatým vrškem"><img src="assets/gallery-curly-fade.webp" alt="Kudrnaté vlasy s krátkým přechodem na zátylku" loading="lazy" decoding="async" width="625" height="1600"></button>
+<button type="button" aria-label="Zvětšit fotografii: Fade s vyholeným vzorem"><img src="assets/gallery-fade-design.webp" alt="Boční pohled na fade s vyholenou linkou nad uchem" loading="lazy" decoding="async" width="625" height="1600"></button>
+<button type="button" aria-label="Zvětšit fotografii: Střih před a po"><img src="assets/gallery-before-after.webp" alt="Dvě fotografie zákazníka před střihem a po něm" loading="lazy" decoding="async" width="904" height="1443"></button>
+<button class="gallery-video" type="button" data-video="assets/gallery-video-1.mp4" aria-label="Otevřít video: Střih zezadu"><img src="assets/gallery-video-1.webp" alt="" loading="lazy" decoding="async" width="379" height="680"><span aria-hidden="true">▶ Video</span></button>
+<button class="gallery-video" type="button" data-video="assets/gallery-video-2.mp4" aria-label="Otevřít video: Střih se světlými prameny"><img src="assets/gallery-video-2.webp" alt="" loading="lazy" decoding="async" width="379" height="680"><span aria-hidden="true">▶ Video</span></button>
+<button class="gallery-video" type="button" data-video="assets/gallery-video-3.mp4" aria-label="Otevřít video: Černobílý záběr z barbershopu"><img src="assets/gallery-video-3.webp" alt="" loading="lazy" decoding="async" width="382" height="680"><span aria-hidden="true">▶ Video</span></button>
+<button type="button" aria-label="Zvětšit fotografii: Low fade"><img src="assets/gallery-low-fade.webp" alt="Pánský low fade s nízkým přechodem nad uchem, zákazník sedí čelem k zrcadlu" loading="lazy" decoding="async" width="1200" height="1200"></button>
+<button type="button" aria-label="Zvětšit fotografii: Mid fade"><img src="assets/gallery-mid-fade.webp" alt="Pánský mid fade s přechodem v polovině boků, pohled na hotový střih před zrcadlem" loading="lazy" decoding="async" width="1200" height="1200"></button>
+<button type="button" aria-label="Zvětšit fotografii: Taper fade"><img src="assets/gallery-taper-fade.webp" alt="Pánský taper fade s jemným přechodem na spáncích a zátylku před zrcadlem" loading="lazy" decoding="async" width="1200" height="1200"></button>
+</div>
+</dialog>
+<dialog class="gallery-viewer" id="mediaDialog" aria-label="Detail z galerie">
+<div class="gallery-window-head"><button class="gallery-close" type="button" aria-label="Zavřít detail">×</button></div>
+<img alt="" hidden>
+<video controls playsinline preload="none" hidden></video>
+</dialog>
 <!-- Spustit vložený kód pro SumUp Bookings -->
 <script src="https://www.sumupbookings.com/embed/sumup-bookings.js" data-slug="barbershopzd" data-label="REZERVOVAT ONLINE" async></script>
 <!-- Kód pro vložení SumUp Bookings -->
@@ -126,18 +172,47 @@ reviewsToggle.addEventListener('click',()=>{
   reviewsToggle.setAttribute('aria-pressed',String(paused));
   reviewsToggle.textContent=paused?'Spustit pás':'Pozastavit pás';
 });
-const dialog=document.getElementById('photoDialog');
-function openPhoto(key){
-  const source=document.querySelector(`[data-photo="${key}"] img`);
-  if(!source)return;
-  const photo=dialog.querySelector('img');
-  photo.src=source.src;
-  photo.alt=source.alt;
-  dialog.showModal();
+const galleryDialog=document.getElementById('galleryDialog');
+const mediaDialog=document.getElementById('mediaDialog');
+const galleryPreview=document.querySelector('.gallery-preview');
+const galleryGrid=galleryDialog.querySelector('.gallery');
+const galleryPhoto=mediaDialog.querySelector('img');
+const galleryVideo=mediaDialog.querySelector('video');
+galleryGrid.prepend(...Array.from(galleryPreview.children,button=>button.cloneNode(true)));
+document.getElementById('openGallery').addEventListener('click',()=>galleryDialog.showModal());
+function openGalleryItem(event){
+  const button=event.target.closest('button');
+  if(!button)return;
+  const image=button.querySelector('img');
+  const videoSource=button.dataset.video;
+  galleryPhoto.hidden=Boolean(videoSource);
+  galleryVideo.hidden=!videoSource;
+  if(videoSource){
+    galleryVideo.poster=image.src;
+    galleryVideo.src=videoSource;
+    galleryVideo.setAttribute('aria-label',button.getAttribute('aria-label').replace('Otevřít video: ','Videoukázka: '));
+  }else{
+    galleryPhoto.src=image.src;
+    galleryPhoto.alt=image.alt;
+  }
+  mediaDialog.showModal();
 }
-document.querySelectorAll('[data-photo]').forEach(button=>button.addEventListener('click',()=>openPhoto(button.dataset.photo)));
-document.getElementById('openGallery').addEventListener('click',()=>openPhoto('kids'));
-dialog.querySelector('button').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+[galleryPreview,galleryGrid].forEach(grid=>grid.addEventListener('click',openGalleryItem));
+[galleryDialog,mediaDialog].forEach(dialog=>{
+  dialog.querySelector('.gallery-close').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+    if(event.target!==dialog)return;
+    const bounds=dialog.getBoundingClientRect();
+    if(event.clientX<bounds.left||event.clientX>bounds.right||event.clientY<bounds.top||event.clientY>bounds.bottom)dialog.close();
+  });
+});
+mediaDialog.addEventListener('close',()=>{
+  if(galleryVideo.hidden)return;
+  galleryVideo.pause();
+  galleryVideo.removeAttribute('src');
+  galleryVideo.removeAttribute('poster');
+  galleryVideo.load();
+  galleryVideo.hidden=true;
+});
 document.querySelectorAll('nav a').forEach(link=>link.addEventListener('click',()=>{document.querySelector('nav .active')?.classList.remove('active');link.classList.add('active')}));
 </script></body></html>
