@@ -45,8 +45,9 @@
 .price{font-size:15px;padding:9px 0}.price small{display:block;color:#bbada0;font-size:12px}
 @media(max-width:850px){.bottom{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.motto{display:none}}
 @media(max-width:600px){.services{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.service h3{font-size:17px}.service-copy{padding:14px 8px;min-height:143px}.service-price{font-size:22px}.bottom{grid-template-columns:minmax(0,1fr)}.price{font-size:16px}.directions-map{height:320px}}
-.voucher-intro{text-align:center;color:#bfae99;margin:-6px 0 20px}
-@media(max-width:600px){.voucher-grid{grid-template-columns:minmax(0,1fr);max-width:420px;margin-inline:auto}.voucher-grid .service img{aspect-ratio:16/9}}
+.voucher-intro,.voucher-checkout-note{text-align:center;color:#bfae99}
+.voucher-intro{margin:-6px 0 4px}
+.voucher-checkout-note{font-size:14px;margin:0 0 20px}
 
 .reviews{padding:30px 0 38px;border-top:1px solid #9b743e66;background:radial-gradient(ellipse at top,#39261a55,transparent 70%)}
 .reviews-head{padding:0 5%;text-align:center}.reviews-head p{color:#bfae99;font-size:14px;margin:10px 0 18px}.reviews-actions{display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:24px}.reviews-actions a{color:var(--gold);text-underline-offset:5px;font-size:14px}.reviews-toggle{border:1px solid #9b743e;border-radius:5px;padding:9px 14px;background:#201612;color:var(--cream);font:inherit;font-size:13px;cursor:pointer}.reviews-toggle:hover{background:#39261a}
@@ -125,18 +126,19 @@ nav{gap:5px}nav a{padding-inline:5px}
 <section class="section wrap" id="vouchery" aria-labelledby="vouchery-title">
 <h2 class="section-title" id="vouchery-title"><span>Vouchery</span></h2>
 <p class="voucher-intro">Dárkové poukazy do Barbershopu Zdeněk Daniel</p>
-<div class="services voucher-grid">
+<p class="voucher-checkout-note" id="voucher-checkout-note">Nákup se otevře v nové kartě SumUp, kde vyberete odpovídající částku.</p>
+<div class="services">
 <article class="service">
 <img src="assets/service-combo-photo.webp" alt="" width="1440" height="1080" loading="lazy" decoding="async">
-<div class="service-copy"><h3>Kompletka</h3><p class="service-detail">Vlasy + vousy</p><p class="service-price">340 Kč</p><a class="service-booking" href="https://giftcards.sumup.com/order/M518BXAV" aria-label="Koupit poukaz – Kompletka">KOUPIT POUKAZ</a></div>
+<div class="service-copy"><h3>Kompletka</h3><p class="service-detail">Vlasy + vousy</p><p class="service-price">340 Kč</p><a class="service-booking" href="https://giftcards.sumup.com/order/M518BXAV" target="_blank" rel="noopener" aria-label="Koupit poukaz – Kompletka, 340 Kč" aria-describedby="voucher-checkout-note">KOUPIT POUKAZ</a></div>
 </article>
 <article class="service">
 <img src="assets/service-kids-photo.webp" alt="" width="1440" height="1080" loading="lazy" decoding="async">
-<div class="service-copy"><h3>Dětský střih do 12 let</h3><p class="service-price">200 Kč</p><a class="service-booking" href="https://giftcards.sumup.com/order/M518BXAV" aria-label="Koupit poukaz – Dětský střih do 12 let">KOUPIT POUKAZ</a></div>
+<div class="service-copy"><h3>Dětský střih do 12 let</h3><p class="service-price">200 Kč</p><a class="service-booking" href="https://giftcards.sumup.com/order/M518BXAV" target="_blank" rel="noopener" aria-label="Koupit poukaz – Dětský střih do 12 let, 200 Kč" aria-describedby="voucher-checkout-note">KOUPIT POUKAZ</a></div>
 </article>
 <article class="service">
 <img src="assets/service-cut-photo.webp" alt="" width="1440" height="1080" loading="lazy" decoding="async">
-<div class="service-copy"><h3>Pánský střih</h3><p class="service-detail">Pouze vlasy</p><p class="service-price">270 Kč</p><a class="service-booking" href="https://giftcards.sumup.com/order/M518BXAV" aria-label="Koupit poukaz – Pánský střih">KOUPIT POUKAZ</a></div>
+<div class="service-copy"><h3>Pánský střih</h3><p class="service-detail">Pouze vlasy</p><p class="service-price">270 Kč</p><a class="service-booking" href="https://giftcards.sumup.com/order/M518BXAV" target="_blank" rel="noopener" aria-label="Koupit poukaz – Pánský střih, 270 Kč" aria-describedby="voucher-checkout-note">KOUPIT POUKAZ</a></div>
 </article>
 </div>
 </section>
